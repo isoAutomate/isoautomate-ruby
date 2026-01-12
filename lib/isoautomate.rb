@@ -1,14 +1,11 @@
-require 'redis'
-require 'json'
-require 'securerandom'
-require 'fileutils'
-require 'base64'
+require "dotenv/load"
+require "isoautomate/version"
+require "isoautomate/config"
+require "isoautomate/exceptions"
+require "isoautomate/utils"
+# client is required last as it depends on the above
+require "isoautomate/client"
 
-# Load internal components
-require_relative 'isoautomate/version'
-require_relative 'isoautomate/config'
-require_relative 'isoautomate/client'
-
-module IsoAutomate
-  # This serves as a namespace for your SDK
+module Isoautomate
+  # Module level logger could go here if needed
 end

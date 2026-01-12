@@ -1,0 +1,26 @@
+# Connect & Credentials
+.env
+.env*.local
+
+# Build artifacts
+*.gem
+*.pkg
+pkg/
+dist/
+tmp/
+
+# Ruby/Bundler
+/.bundle/
+/vendor/bundle/
+/lib/bundler/man/
+Gemfile.lock
+
+# Test artifacts
+spec/examples.txt
+.rspec_status
+screenshots/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
